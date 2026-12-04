@@ -1,0 +1,16 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "supported_formats": [4, 255],
+    "min_format": [4, 0],
+    "max_format": [255, 0],
+    "description": "版本1.2,「鉱物工芸」我流偽中国語謎之翻訳、正確翻訳未実施可能性有（著者：Net.Sukanmen）"
+},
+	"language": {
+    "ncg_isk": {
+      "name": "偽中国語",
+      "region": "異世界",
+      "bidirectional": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+	"not-enough-vulkan.option.skip_wayland_patches": "径陸表示系統修正",
+	"not-enough-vulkan.option.skip_wayland_patches.tooltip": "林努斯作業系統上和径陸表示系統互換性修正、「図形庫枠組」解法有効化（唯和径陸表示系統使用時可）。一部効果遊戯再起動必要",
+	"not-enough-vulkan.option.monitor_selector": "全画面表示器",
+	"not-enough-vulkan.option.monitor_selector.tooltip": "遊戯全画面模態時使用表示器",
+	"not-enough-vulkan.option.force_x11": "強制乂十一表示系統",
+	"not-enough-vulkan.option.force_x11.tooltip": "強制遊戯於「乂十一表示系統」（或乂・径陸互換器）実行、非原生径陸表示系統。此径陸表示系統関連不具合修正、再起動必要"
+}

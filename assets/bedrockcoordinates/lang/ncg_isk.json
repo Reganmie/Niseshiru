@@ -1,0 +1,10 @@
+{
+	"options.bedrockcoordinates.show_coordinates": "座標表示",
+	"hud.coordinates.position": "座標: %s, %s, %s",
+	"key.categories.bedrockcoordinates.keybinds": "統合版座標表示",
+	"key.bedrockcoordinates.toggle_mode": "座標模態切替",
+	"bedrockcoordinates.toast.title": "統合版座標表示",
+	"bedrockcoordinates.mode.block": "塊",
+	"bedrockcoordinates.mode.xyz": "XYZ",
+	"bedrockcoordinates.mode_switched": "座標: %s"
+}

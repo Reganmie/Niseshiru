@@ -1,0 +1,18 @@
+{
+	"language.default.tooltip": "「鉱物工芸」標準言語",
+	"options.languagereload.title": "言語再読込選項",
+	"options.languagereload.multilingualItemSearch": "多言語検索",
+	"options.languagereload.multilingualItemSearch.tooltip": "創造模態持物欄及配合表中、選択済全言語検索可能",
+	"options.languagereload.removableDefaultLanguage": "標準言語",
+	"options.languagereload.removableDefaultLanguage.removable": "除去可能",
+	"options.languagereload.removableDefaultLanguage.removable.tooltip": "英語（米国）選択解除許可。調整用設定",
+	"options.languagereload.removableDefaultLanguage.fixed": "固定",
+	"options.languagereload.removableDefaultLanguage.fixed.tooltip": "英語（米国）選択解除防止",
+	"key.debug.reloadLanguages": "言語再読込",
+	"debug.reload_languages.help": "F3＋J = 言語再読込（Shift押言語順送）",
+	"debug.reload_languages.message": "言語再読込完了",
+	"debug.reload_languages.switch.success": "言語設定：%s",
+	"debug.reload_languages.switch.failure": "言語順送不能。設定中其他言語切替後再試行請",
+	"modmenu.summaryTranslation.languagereload": "読込時間短縮及言語予備追加",
+	"modmenu.descriptionTranslation.languagereload": "言語切替高速化、言語選択画面検索欄及複数選択導入、道具検索多言語化、「Shift＋F3＋J」言語順送及「F3＋J」再読込調試機能追加"
+}

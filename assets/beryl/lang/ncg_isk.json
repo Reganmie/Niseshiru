@@ -1,0 +1,14 @@
+{
+	"beryl.keybind.toggle": "着色器切替",
+	"key.category.beryl.keybinds": "緑柱石",
+	"beryl.options.toggle": "着色器使用",
+	"beryl.options.atmospheric_fog_int": "大気霧強度",
+	"beryl.options.bloom_int": "輝光強度",
+	"beryl.options.shadow.colored": "有色影子",
+	"beryl.options.shadow.res": "影子解像度",
+	"beryl.options.shadow.rd": "影子描画距離",
+	"beryl.options.textured_sun": "模様太陽",
+	"beryl.options.waving_water": "波立水",
+	"beryl.options.ssr": "画面空間反射",
+	"beryl.options.pages.graphics": "描画"
+}
