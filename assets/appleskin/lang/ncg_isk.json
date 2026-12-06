@@ -3,9 +3,9 @@
 	"text.autoconfig.appleskin.option.showFoodValuesInTooltip": "道具提示食料値表示",
 	"text.autoconfig.appleskin.option.showFoodValuesInTooltip.@Tooltip": "有効場合、SHIFT鍵押時、食料之道具提示、空腹度与満腹度之値表示",
 	"text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways": "常時食料値道具提示表示",
-	"text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways.@Tooltip": "有効場合、食料之道具提示、空腹度与満腹度之値自動表示（SHIFT鍵押必要無）",
+	"text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways.@Tooltip": "有効場合、食料之道具提示、空腹度与満腹度之値自動表示(SHIFT鍵押必要無)",
 	"text.autoconfig.appleskin.option.showFoodValuesHudOverlay": "所持時食料回復量表示",
-	"text.autoconfig.appleskin.option.showFoodValuesHudOverlay.@Tooltip": "有効場合、現在、手持時食料回復実行空腹度（「showSaturationHudOverlay」有効場合満腹度）表示",
+	"text.autoconfig.appleskin.option.showFoodValuesHudOverlay.@Tooltip": "有効場合、現在、手持時食料回復実行空腹度(「showSaturationHudOverlay」有効場合満腹度)表示",
 	"text.autoconfig.appleskin.option.showFoodValuesHudOverlayWhenOffhand": "別手時食料也重複層表示",
 	"text.autoconfig.appleskin.option.showFoodValuesHudOverlayWhenOffhand.@Tooltip": "有効場合、別手時食料也空腹度・満腹度・体力之重複層表示有効了",
 	"text.autoconfig.appleskin.option.showFoodHealthHudOverlay": "予測体力回復表示",
@@ -19,7 +19,7 @@
 	"text.autoconfig.appleskin.option.showVanillaAnimationsOverlay": "顔上表示図示、原版之動画合動",
 	"text.autoconfig.appleskin.option.showVanillaAnimationsOverlay.@Tooltip": "有効場合、体力与空腹度之重覆層、鉱物工芸之図示動画合揺",
 	"text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha": "顔上表示之図示最大閃光透明度",
-	"text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "図示点滅実行際之最大不透明度（1.0=不透明, 0.0=透明）",
+	"text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "図示点滅実行際之最大不透明度(1.0=不透明, 0.0=透明)",
 	"modmenu.summaryTranslation.appleskin": "食料関連之顔上表示改善拡張機能",
 	"modmenu.descriptionTranslation.appleskin": "食料関連之顔上表示様々改善了"
 }

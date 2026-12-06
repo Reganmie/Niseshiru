@@ -1,5 +1,5 @@
 {
-	"hud.days_played": "遊楽日数: %s",
-	"hud.days_played.too_many": "遊楽日数: 数得切無程 !",
+	"hud.days_played": "遊楽日数 : %s",
+	"hud.days_played.too_many": "遊楽日数 : 数得切無程 !",
 	"options.daysplayed.show_days_played": "遊楽日数表示"
 }

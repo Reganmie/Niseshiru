@@ -9,7 +9,7 @@
 	"iris.shaders.debug.restartNoDebug": "着色器除虫有効；「新生鍛造」与「開放図形庫」除虫支援了",
 	"iris.load.failure.shader": "着色器包読込失敗了！間違之着色器開発者報告請",
 	"iris.load.failure.generic": "「虹彩」着色器読込間違発生了。「虹彩」開発者報告",
-	"iris.shaders.ssbofailure": "此着色器、貴方之画像処理装置支援無特定機能（SSBO）要求。正動作無可能性有",
+	"iris.shaders.ssbofailure": "此着色器、貴方之画像処理装置支援無特定機能(SSBO)要求。正動作無可能性有",
 	"iris.keybind.reload": "着色器再読込",
 	"iris.keybind.shaderPackSelection": "着色器包選択画面",
 	"iris.keybind.wireframe": "立体図形各面稜線表 (SP 僅)",

@@ -5,7 +5,7 @@
 	"key.entityculling.toggleBoxes": "表示剔除箱切替",
 	"text.entityculling.tab.general_options": "一般",
 	"text.entityculling.tab.tick_culling": "無視滴刻剔除",
-	"text.entityculling.tab.tick_culling.tooltip": "此頁選択実体剔除被時其滴刻方法最適化無。此滴刻必要特定機能維持実体（例：船）有用",
+	"text.entityculling.tab.tick_culling.tooltip": "此頁選択実体剔除被時其滴刻方法最適化無。此滴刻必要特定機能維持実体(例：船)有用",
 	"text.entityculling.tab.entity_culling": "無視実体剔除",
 	"text.entityculling.tab.entity_culling.tooltip": "此頁選択実体完全剔除無。此主要客端実体、或可視否問描画必要実体用",
 	"text.entityculling.tab.block_entity_culling": "無視塊実体剔除",
