@@ -1,6 +1,4 @@
-# <img src="pack.png" alt="Niseshiru" width="25"> 偽汁（Niseshiru）
-
-### README 頁作業中……
+# <img src="pack.png" alt="Niseshiru" width="28"> 偽汁（Niseshiru）
 
 ## ㊀ 概要
 
